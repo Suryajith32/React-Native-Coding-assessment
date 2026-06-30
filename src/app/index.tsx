@@ -29,7 +29,7 @@ export default function OnboardingScreen() {
           <View style={styles.buttonRing}>
             <Pressable
               style={({ pressed }) => [styles.button, pressed && styles.pressed]}
-              onPress={() => router.replace('/(tabs)/index')}>
+              onPress={() => router.replace('/login')}>
               <SymbolView
                 name={{ ios: 'chevron.right', android: 'chevron_right', web: 'chevron_right' }}
                 tintColor="#FFFFFF"
